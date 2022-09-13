@@ -20,6 +20,10 @@ function App({ roomSession }) {
 }
 ```
 
+### useMembers
+
+...
+
 ## Components
 
 ...
