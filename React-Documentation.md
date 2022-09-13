@@ -64,8 +64,7 @@ function App() {
   const { self, members, removeAll } = useMembers(roomSession);
   return (
     <>
-	  I am {self?.name ?? "connecting.."}.
-	  
+      I am {self?.name ?? "connecting.."}.  
       {members.map((m) => (
         <button onClick={() => m.remove()}>
           Remove {m.name}
