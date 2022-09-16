@@ -146,8 +146,8 @@ function App() {
 
 ## Components
 
-- [`<LocalStream>`](/packages/react/src/components/LocalStream)
-- [`<RemoteStream>`](/packages/react/src/components/RemoteStream)
-- [`<RoomPreview>`](/packages/react/src/components/RoomPreview)
-- [`<Video>`](/packages/react/src/components/Video)
-- [`<VideoConference>`](/packages/react/src/components/VideoConference)
+- [`<LocalStream>`](https://github.com/signalwire-community/react/blob/main/packages/react/src/components/LocalStream)
+- [`<RemoteStream>`](https://github.com/signalwire-community/react/blob/main/packages/react/src/components/RemoteStream)
+- [`<RoomPreview>`](https://github.com/signalwire-community/react/blob/main/packages/react/src/components/RoomPreview)
+- [`<Video>`](https://github.com/signalwire-community/react/blob/main/packages/react/src/components/Video)
+- [`<VideoConference>`](https://github.com/signalwire-community/react/blob/main/packages/react/src/components/VideoConference)
