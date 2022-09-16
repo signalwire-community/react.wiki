@@ -122,6 +122,20 @@ function App() {
 
 ```
 
+### useStatus
+This hook takes a Room Session, and returns an object with its status information. The `active` property is true as long as the client is connected to the Room Session.
+```jsx
+import { useStatus } from "@signalwire-community/react";
+
+function App() {
+  const { active } = useStatus(roomSession);
+  return (
+      {active ? <Controls /> : <Loading />}
+  );
+}
+
+```
+
 ### useWebRTC
 Maintains an up-to-date list of permitted I/O devices, and tracks it's changes (eg. when user connects his headphones). This hook does not require a Room Session as an input. This hook keeps a list of cameras, microphones, and speakers by default. If you don't need to access camera at all, pass `{camera:false}`. Same for microphone and speaker. 
 
